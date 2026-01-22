@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .form-container {
+            width: 700px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border: 1px solid #ccc;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h3 {
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #999;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="number"] {
+            width: 100%;
+            padding: 7px;
+            margin-top: 5px;
+        }
+
+        .inline-group {
+            display: flex;
+            gap: 20px;
+        }
+
+        .radio-group label {
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        .checkbox {
+            margin-top: 10px;
+        }
+
+        .signature {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+    <h1>Event Registration Form</h1>
+
+    <h3>About This Event</h3>
+    <table>
+        <tr>
+            <th>Event Name</th>
+            <td>Digital Marketing Masterclass</td>
+        </tr>
+        <tr>
+            <th>Date</th>
+            <td>October 15, 2028</td>
+        </tr>
+        <tr>
+            <th>Time</th>
+            <td>2:00 PM - 4:00 PM</td>
+        </tr>
+        <tr>
+            <th>Speaker</th>
+            <td>Sarah Johnson (Digital Marketing Expert)</td>
+        </tr>
+    </table>
+
+    <h3>Participant Information</h3>
+
+    <div class="form-group">
+        <label>Full Name</label>
+        <input type="text">
+    </div>
+
+    <div class="form-group">
+        <label>Date of Birth</label>
+        <input type="date">
+    </div>
+
+    <div class="inline-group">
+        <div class="form-group">
+            <label>Gender</label><br>
+            <div class="radio-group">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Where did you hear about this virtual event?</label><br>
+        <div class="radio-group">
+            <input type="radio" name="source"> Facebook
+            <input type="radio" name="source"> YouTube
+            <input type="radio" name="source"> Instagram
+            <input type="radio" name="source"> Twitter
+            <input type="radio" name="source"> Other
+        </div>
+    </div>
+
+    <h3>Payment Information</h3>
+
+    <div class="inline-group">
+        <div class="form-group">
+            <label>Number of Tickets</label>
+            <input type="number">
+        </div>
+
+        <div class="form-group">
+            <label>Payment Method</label><br>
+            <div class="radio-group">
+                <input type="radio" name="payment"> Credit Card
+                <input type="radio" name="payment"> Debit Card
+                <input type="radio" name="payment"> Cash
+                <input type="radio" name="payment"> Check
+            </div>
+        </div>
+    </div>
+
+    <div class="checkbox">
+        <input type="checkbox"> Yes, I understand and accept the terms and conditions.
+    </div>
+
+    <div class="signature">
+        <div class="form-group">
+            <label>Signature</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Date Signed</label>
+            <input type="date">
+        </div>
+    </div>
+
+    <div class="footer">
+        Thank you for registering! <br>
+        Webinar Pros LLC
+    </div>
+</div>
+
+</body>
+</html>
